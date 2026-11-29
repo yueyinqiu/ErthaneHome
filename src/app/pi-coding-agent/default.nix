@@ -25,8 +25,12 @@ let
 
           bind.rw = [
             [ (sloth.mkdir (sloth.concat' "/tmp/nixpak-" sloth.instanceId)) "/tmp" ]
-            "${config.home.homeDirectory}/.pi/agent"
+            [
+              (sloth.mkdir sloth.appDataDir)
+              config.home.homeDirectory
+            ]
             config.my.paths.s
+            "${config.home.homeDirectory}/.pi/agent"
           ];
 
           bind.ro = [
