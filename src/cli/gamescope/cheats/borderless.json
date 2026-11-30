@@ -1,0 +1,18 @@
+{
+  "Command": [
+    {
+      "$type": "CommandTokenLiteral",
+      "Value": "gamescope"
+    },
+    {
+      "$type": "CommandTokenLiteral",
+      "Value": "-b"
+    },
+    {
+      "$type": "CommandTokenLiteral",
+      "Value": "--"
+    }
+  ],
+  "Description": "gamescope; borderless; launch; game",
+  "ExtraArguments": true
+}
