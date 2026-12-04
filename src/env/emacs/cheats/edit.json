@@ -1,0 +1,18 @@
+{
+  "Command": [
+    {
+      "$type": "CommandTokenLiteral",
+      "Value": "emacs"
+    },
+    {
+      "$type": "CommandTokenVariable",
+      "Name": "file",
+      "Suggester": {
+        "$type": "ArgumentSuggesterCsharp",
+        "ScriptPath": "list-files.cs"
+      }
+    }
+  ],
+  "Description": "emacs; edit",
+  "ExtraArguments": false
+}
