@@ -46,7 +46,7 @@
 (set-language-environment "UTF-8")
 
 ;; --- Fonts ---
-(set-face-attribute 'default nil :height 150)
+(set-face-attribute 'default nil :height 135)
 (when (member "Maple Mono Normal NF CN" (font-family-list))
   (set-face-attribute 'default nil :family "Maple Mono Normal NF CN")
   (set-face-attribute 'fixed-pitch nil :family "Maple Mono Normal NF CN")
@@ -54,9 +54,9 @@
 
 ;; --- Frame appearance ---
 (when (display-graphic-p)
-  (add-to-list 'default-frame-alist '(internal-border-width . 12))
+  (add-to-list 'default-frame-alist '(internal-border-width . 8))
   (add-to-list 'default-frame-alist '(undecorated . t))
-  (set-frame-parameter nil 'internal-border-width 12)
+  (set-frame-parameter nil 'internal-border-width 8)
   (set-frame-parameter nil 'undecorated t))
 
 ;; --- Theme ---
