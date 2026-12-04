@@ -47,11 +47,7 @@
 
 ;; --- Fonts (GUI only) ---
 (when (display-graphic-p)
-  (set-face-attribute 'default nil :height 135)
-  (when (member "Maple Mono Normal NF CN" (font-family-list))
-    (set-face-attribute 'default nil :family "Maple Mono Normal NF CN")
-    (set-face-attribute 'fixed-pitch nil :family "Maple Mono Normal NF CN")
-    (set-face-attribute 'fixed-pitch-serif nil :family "Maple Mono Normal NF CN")))
+  (set-face-attribute 'default nil :height 135))
 
 ;; --- Frame appearance ---
 (when (display-graphic-p)
