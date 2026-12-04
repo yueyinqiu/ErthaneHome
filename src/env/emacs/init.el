@@ -45,12 +45,13 @@
 (prefer-coding-system 'utf-8)
 (set-language-environment "UTF-8")
 
-;; --- Fonts ---
-(set-face-attribute 'default nil :height 135)
-(when (member "Maple Mono Normal NF CN" (font-family-list))
-  (set-face-attribute 'default nil :family "Maple Mono Normal NF CN")
-  (set-face-attribute 'fixed-pitch nil :family "Maple Mono Normal NF CN")
-  (set-face-attribute 'fixed-pitch-serif nil :family "Maple Mono Normal NF CN"))
+;; --- Fonts (GUI only) ---
+(when (display-graphic-p)
+  (set-face-attribute 'default nil :height 135)
+  (when (member "Maple Mono Normal NF CN" (font-family-list))
+    (set-face-attribute 'default nil :family "Maple Mono Normal NF CN")
+    (set-face-attribute 'fixed-pitch nil :family "Maple Mono Normal NF CN")
+    (set-face-attribute 'fixed-pitch-serif nil :family "Maple Mono Normal NF CN")))
 
 ;; --- Frame appearance ---
 (when (display-graphic-p)
