@@ -30,6 +30,8 @@ let
         app.binPath = "bin/emacs";
 
         bubblewrap = {
+          sharePgid = true;
+
           tmpfs = [ "/etc/ssh" ];
 
           env = {
