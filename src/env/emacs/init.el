@@ -17,6 +17,14 @@
 (global-auto-revert-mode 1)
 (setq ring-bell-function 'ignore)
 (setq use-short-answers t)
+(setq-default line-spacing 0.15)
+(setq scroll-margin 4)
+(setq scroll-conservatively 101)
+(setq auto-window-vscroll nil)
+(setq frame-resize-pixelwise t)
+(setq window-resize-pixelwise t)
+(setq use-dialog-box nil)
+(setq-default cursor-in-non-selected-windows nil)
 
 ;; --- Editing defaults ---
 (setq-default indent-tabs-mode nil)
@@ -38,10 +46,20 @@
 (set-language-environment "UTF-8")
 
 ;; --- Fonts ---
-(when (member "Maple Mono NF CN" (font-family-list))
-  (set-face-attribute 'default nil :family "Maple Mono NF CN" :height 120))
-(when (member "Microsoft YaHei" (font-family-list))
-  (set-fontset-font t 'han "Microsoft YaHei"))
+(set-face-attribute 'default nil :height 150)
+(when (member "Maple Mono Normal NF CN" (font-family-list))
+  (set-face-attribute 'default nil :family "Maple Mono Normal NF CN")
+  (set-face-attribute 'fixed-pitch nil :family "Maple Mono Normal NF CN")
+  (set-face-attribute 'fixed-pitch-serif nil :family "Maple Mono Normal NF CN"))
+
+;; --- Frame appearance ---
+(when (display-graphic-p)
+  (add-to-list 'default-frame-alist '(internal-border-width . 12))
+  (add-to-list 'default-frame-alist '(undecorated . t))
+  (set-frame-parameter nil 'internal-border-width 12)
+  (set-frame-parameter nil 'undecorated t))
 
 ;; --- Theme ---
-(ignore-errors (load-theme 'modus-vivendi t))
+(setq modus-themes-italic-constructs t)
+(setq modus-themes-bold-constructs t)
+(ignore-errors (load-theme 'modus-vivendi-tinted t))
