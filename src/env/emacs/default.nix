@@ -13,8 +13,6 @@ let
     src = pkgs.writeText "default.el" (builtins.readFile ./init.el);
   };
 
-  emacsWithConfig = emacsPkgs.emacsWithPackages (_: [ emacsConfig ]);
-
   emacs = config.my.lib.mkNixPak {
     config =
       { sloth, ... }:
@@ -24,26 +22,27 @@ let
           nixpak.nixpakModules.network
         ];
 
-        flatpak.appId = "org.gnu.Emacs";
-
-        app.package = emacsWithConfig;
+        app.package = emacsPkgs.emacsWithPackages (_: [
+          emacsConfig
+        ]);
         app.binPath = "bin/emacs";
 
         bubblewrap = {
           tmpfs = [ "/etc/ssh" ];
 
           env = {
-            BROWSER = "gio open";
             TMPDIR = "/tmp";
           };
 
           bind.rw = [
-            [ (sloth.mkdir (sloth.concat' "/tmp/nixpak-" sloth.instanceId)) "/tmp" ]
+            [
+              (sloth.mkdir (sloth.concat' "/tmp/nixpak-" sloth.instanceId))
+              "/tmp"
+            ]
             [
               (sloth.mkdir sloth.appDataDir)
               config.home.homeDirectory
             ]
-            (sloth.mkdir (sloth.concat' sloth.xdgConfigHome "/emacs"))
             config.my.paths.s
           ];
 
