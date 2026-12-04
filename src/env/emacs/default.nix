@@ -21,9 +21,11 @@ let
           nixpak.nixpakModules.gui-base
           nixpak.nixpakModules.network
         ];
-
-        app.package = emacsPkgs.emacsWithPackages (_: [
+        app.package = emacsPkgs.emacsWithPackages (epkgs: [
           emacsConfig
+          epkgs.magit
+          epkgs.vertico
+          epkgs.consult
         ]);
         app.binPath = "bin/emacs";
 

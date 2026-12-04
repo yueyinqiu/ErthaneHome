@@ -1,5 +1,4 @@
-;;; Minimal Emacs setup, managed declaratively via Home Manager.
-;;; Home Manager appends this file to Emacs' `default.el`.
+;;; Minimal Emacs setup, built declaratively as Emacs' `default.el`.
 
 ;; --- Startup / UI ---
 (setq inhibit-startup-screen t)
@@ -12,7 +11,6 @@
 (global-display-line-numbers-mode 1)
 (column-number-mode 1)
 (show-paren-mode 1)
-(electric-pair-mode 1)
 (recentf-mode 1)
 (savehist-mode 1)
 (save-place-mode 1)
@@ -32,7 +30,6 @@
 (setq user-emacs-directory (expand-file-name "~/.config/emacs/"))
 (make-directory user-emacs-directory t)
 (setq custom-file (expand-file-name "custom.el" user-emacs-directory))
-(setq package-user-dir (expand-file-name "elpa" user-emacs-directory))
 (when (file-exists-p custom-file)
   (load custom-file t))
 
@@ -48,11 +45,3 @@
 
 ;; --- Theme ---
 (ignore-errors (load-theme 'modus-vivendi t))
-
-;; --- Package archives (for trying MELPA/ELPA packages) ---
-(require 'package)
-(setq package-archives
-      '(("gnu"    . "https://elpa.gnu.org/packages/")
-        ("nongnu" . "https://elpa.nongnu.org/nongnu/")
-        ("melpa"  . "https://melpa.org/packages/")))
-(package-initialize)
