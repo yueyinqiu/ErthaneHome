@@ -46,6 +46,14 @@
               "image"
             ];
           }
+          {
+            id = "Atria-Dawn";
+            name = "Atria-Dawn";
+            contextWindow = 500000;
+            maxTokens = 65536;
+            reasoning = true;
+            input = [ "text" ];
+          }
         ];
       };
     };
