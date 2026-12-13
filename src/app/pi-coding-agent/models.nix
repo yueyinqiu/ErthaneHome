@@ -49,7 +49,7 @@
           {
             id = "Atria-Dawn";
             name = "Atria-Dawn";
-            contextWindow = 500000;
+            contextWindow = 450000;
             maxTokens = 65536;
             reasoning = true;
             input = [ "text" ];
