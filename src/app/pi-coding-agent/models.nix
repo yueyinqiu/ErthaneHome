@@ -1,8 +1,8 @@
 { ... }:
 {
   programs.pi-coding-agent.settings = {
-    defaultProvider = "tensoris";
-    defaultModel = "deepseek-v4-pro-0813";
+    defaultProvider = "tongji";
+    defaultModel = "Qwen4-35B-A3B";
     defaultThinkingLevel = "low";
   };
 
