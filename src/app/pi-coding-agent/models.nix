@@ -26,6 +26,17 @@
               "image"
             ];
           }
+          {
+            id = "Qwen4-35B-A3B";
+            name = "Qwen4-35B-A3B";
+            contextWindow = 900000;
+            maxTokens = 262144;
+            reasoning = true;
+            input = [
+              "text"
+              "image"
+            ];
+          }
         ];
       };
       "intern-ai" = {
