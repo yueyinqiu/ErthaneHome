@@ -54,6 +54,17 @@
             reasoning = true;
             input = [ "text" ];
           }
+          {
+            id = "glm-5.3-flash-3rd";
+            name = "glm-5.3-flash-3rd";
+            contextWindow = 900000;
+            maxTokens = 131072;
+            reasoning = true;
+            input = [
+              "text"
+              "image"
+            ];
+          }
         ];
       };
     };
