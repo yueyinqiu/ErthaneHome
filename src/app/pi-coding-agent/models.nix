@@ -26,6 +26,15 @@
               "image"
             ];
           }
+        ];
+      };
+      "tongji-free" = {
+        baseUrl = "https://agi.tongji.edu.cn/v1";
+        api = "openai-completions";
+        compat = {
+          supportsDeveloperRole = false;
+        };
+        models = [
           {
             id = "Qwen4-35B-A3B";
             name = "Qwen4-35B-A3B";
