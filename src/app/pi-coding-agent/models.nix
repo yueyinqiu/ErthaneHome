@@ -78,20 +78,6 @@
           }
         ];
       };
-      "test" = {
-        baseUrl = "https://discovery-api.intern-ai.org.cn/v1";
-        api = "openai-completions";
-        models = [
-          {
-            id = "test-model";
-            name = "test-model";
-            contextWindow = 450000;
-            maxTokens = 65536;
-            reasoning = true;
-            input = [ "text" ];
-          }
-        ];
-      };
     };
   };
 }
