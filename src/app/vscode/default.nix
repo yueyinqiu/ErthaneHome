@@ -64,7 +64,7 @@ in
             "exec"
             "${config.my.packages.vscode}/bin/code"
           ]
-        }
+        } "$@"
       '';
     })
   ];
