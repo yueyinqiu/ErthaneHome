@@ -18,14 +18,4 @@
     default = [ "gnome" ];
     "org.freedesktop.impl.portal.FileChooser" = "termfilechooser";
   };
-
-  home.packages = [
-    (pkgs.writeShellApplication {
-      name = "n";
-      text = lib.escapeShellArgs [
-        "exec"
-        "${config.my.packages.niri}/bin/niri-session"
-      ];
-    })
-  ];
 }

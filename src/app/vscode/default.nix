@@ -62,14 +62,9 @@ in
         ${
           lib.escapeShellArgs [
             "exec"
-            "${config.my.packages.niri}/bin/niri"
-            "msg"
-            "action"
-            "spawn"
-            "--"
             "${config.my.packages.vscode}/bin/code"
           ]
-        } "$PWD"
+        }
       '';
     })
   ];
