@@ -33,6 +33,7 @@
     home-manager-mihomo-manager.url = "github:MihomoManager/HomeManagerMihomoManager";
     baidunetdisk.url = "github:yueyinqiu/BaidunetdiskNix";
     nixpak.url = "github:nixpak/nixpak";
+    nix-pkgs.url = "github:Veng0923/nix-pkgs";
   };
 
   outputs = inputs: {
@@ -53,6 +54,7 @@
           niri = inputs.niri.packages.${system};
           baidunetdisk = inputs.baidunetdisk.packages.${system};
           nixpak = inputs.nixpak;
+          nix-pkgs = inputs.nix-pkgs.packages.${system};
         };
         modules = [
           inputs.NixVirt.homeModules.default
