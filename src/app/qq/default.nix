@@ -26,8 +26,10 @@ let
 
           bind.ro = [
             "/etc"
-            "/run/current-system/sw/bin"
-            "${config.home.homeDirectory}/.nix-profile/bin"
+            "/usr"
+            "/bin"
+            "/run/current-system"
+            "${config.home.homeDirectory}/.nix-profile"
           ];
 
           env = {
