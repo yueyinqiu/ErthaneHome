@@ -50,7 +50,7 @@ in
 
   xdg.configFile."shotori/settings.toml".text = ''
     [notify]
-    on_copy = false
+    enabled = false
   '';
 
   home.packages = [
