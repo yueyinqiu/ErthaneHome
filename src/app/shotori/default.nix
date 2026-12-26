@@ -30,6 +30,7 @@ let
               (sloth.mkdir sloth.appDataDir)
               config.home.homeDirectory
             ]
+            "${config.xdg.configHome}/shotori"
             config.my.paths.s
           ];
 
@@ -46,6 +47,11 @@ let
 in
 {
   my.packages.shotori-bin = shotori.config.env;
+
+  xdg.configFile."shotori/settings.toml".text = ''
+    [notify]
+    on_copy = false
+  '';
 
   home.packages = [
     config.my.packages.shotori-bin
