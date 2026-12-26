@@ -1,4 +1,4 @@
-{ config, ... }:
+{ config, pkgs, ... }:
 {
   programs.vscode.profiles.default = {
     userSettings = {
@@ -45,6 +45,7 @@
       "files.simpleDialog.enable" = true;
       "files.dialog.defaultPath" = config.my.paths.s;
 
+      "git.path" = "${pkgs.git}/bin/git";
       "git.autofetch" = true;
       "git.openRepositoryInParentFolders" = "always";
       "git.confirmSync" = false;
