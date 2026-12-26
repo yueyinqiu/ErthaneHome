@@ -26,16 +26,12 @@ let
 
           bind.ro = [
             "/etc"
-            "/usr"
-            "/bin"
-            "/run/current-system"
-            "${config.home.homeDirectory}/.nix-profile"
           ];
 
           env = {
             NIXOS_OZONE_WL = "1";
             TMPDIR = "/tmp";
-            BROWSER = "gio open";
+            BROWSER = "${pkgs.glib.bin}/bin/gio open";
           };
         };
       };
