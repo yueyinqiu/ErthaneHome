@@ -680,19 +680,13 @@
       _props = {
         "hotkey-overlay-title" = null;
       };
-      "screenshot" = { };
-    };
-    "Ctrl+Print" = {
-      _props = {
-        "hotkey-overlay-title" = null;
-      };
-      "screenshot-screen" = { };
+      "spawn-sh" = [ "shotori" ];
     };
     "Alt+Print" = {
       _props = {
         "hotkey-overlay-title" = null;
       };
-      "screenshot-window" = { };
+      "screenshot" = { };
     };
 
     # --- Wheel scrolling ---
