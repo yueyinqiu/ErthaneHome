@@ -41,7 +41,7 @@
       };
       "spawn-sh" = [
         (lib.escapeShellArgs [
-          "ghostty"
+          "${config.my.packages.ghostty}/bin/ghostty"
           "--working-directory=${config.my.paths.s}"
         ])
       ];
@@ -62,28 +62,51 @@
         "allow-when-locked" = true;
         "hotkey-overlay-title" = null;
       };
-      "spawn-sh" = [ "volumectl -u up" ];
+      "spawn-sh" = [
+        (lib.escapeShellArgs [
+          "${config.my.packages.avizo}/bin/volumectl"
+          "-u"
+          "up"
+        ])
+      ];
     };
     "XF86AudioLowerVolume" = {
       _props = {
         "allow-when-locked" = true;
         "hotkey-overlay-title" = null;
       };
-      "spawn-sh" = [ "volumectl -u down" ];
+      "spawn-sh" = [
+        (lib.escapeShellArgs [
+          "${config.my.packages.avizo}/bin/volumectl"
+          "-u"
+          "down"
+        ])
+      ];
     };
     "XF86AudioMute" = {
       _props = {
         "allow-when-locked" = true;
         "hotkey-overlay-title" = null;
       };
-      "spawn-sh" = [ "volumectl toggle-mute" ];
+      "spawn-sh" = [
+        (lib.escapeShellArgs [
+          "${config.my.packages.avizo}/bin/volumectl"
+          "toggle-mute"
+        ])
+      ];
     };
     "XF86AudioMicMute" = {
       _props = {
         "allow-when-locked" = true;
         "hotkey-overlay-title" = null;
       };
-      "spawn-sh" = [ "volumectl -m toggle-mute" ];
+      "spawn-sh" = [
+        (lib.escapeShellArgs [
+          "${config.my.packages.avizo}/bin/volumectl"
+          "-m"
+          "toggle-mute"
+        ])
+      ];
     };
 
     # --- Media (playerctl) ---
@@ -122,14 +145,24 @@
         "allow-when-locked" = true;
         "hotkey-overlay-title" = null;
       };
-      "spawn-sh" = [ "lightctl up" ];
+      "spawn-sh" = [
+        (lib.escapeShellArgs [
+          "${config.my.packages.avizo}/bin/lightctl"
+          "up"
+        ])
+      ];
     };
     "XF86MonBrightnessDown" = {
       _props = {
         "allow-when-locked" = true;
         "hotkey-overlay-title" = null;
       };
-      "spawn-sh" = [ "lightctl down" ];
+      "spawn-sh" = [
+        (lib.escapeShellArgs [
+          "${config.my.packages.avizo}/bin/lightctl"
+          "down"
+        ])
+      ];
     };
 
     # --- Focus movement ---
@@ -680,7 +713,7 @@
       _props = {
         "hotkey-overlay-title" = null;
       };
-      "spawn-sh" = [ "shotori" ];
+      "spawn-sh" = [ (lib.escapeShellArgs [ "${config.my.packages.shotori-bin}/bin/shotori" ]) ];
     };
     "Alt+Print" = {
       _props = {
