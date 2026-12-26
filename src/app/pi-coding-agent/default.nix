@@ -38,9 +38,11 @@ let
             "/usr"
             "/etc"
             "/bin"
-            "/run/current-system"
-            "${config.xdg.stateHome}/nix/profiles"
-            "${config.home.homeDirectory}/.nix-profile"
+
+            "/run/wrappers/bin"
+            "/run/current-system/sw/bin"
+            "${config.home.homeDirectory}/.nix-profile/bin"
+            
             "${config.home.homeDirectory}/.ssh"
             "${config.xdg.configHome}/git"
           ];

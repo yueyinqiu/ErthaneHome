@@ -26,6 +26,8 @@ let
 
           bind.ro = [
             "/etc"
+
+            "/run/wrappers/bin"
             "/run/current-system/sw/bin"
             "${config.home.homeDirectory}/.nix-profile/bin"
           ];

@@ -32,8 +32,11 @@ let
 
           bind.ro = [
             "/etc"
-            "/run/current-system"
-            "${config.home.homeDirectory}/.nix-profile"
+
+            "/run/wrappers/bin"
+            "/run/current-system/sw/bin"
+            "${config.home.homeDirectory}/.nix-profile/bin"
+            
             "${config.home.homeDirectory}/.ssh"
             "${config.xdg.configHome}/git"
             (sloth.envOr "SSH_AUTH_SOCK" "/dev/null")
