@@ -24,8 +24,6 @@ let
         };
 
         bubblewrap = {
-          dieWithParent = true;
-
           bind.rw = [
             [ (sloth.mkdir (sloth.concat' "/tmp/nixpak-" sloth.instanceId)) "/tmp" ]
             [
