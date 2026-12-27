@@ -653,22 +653,6 @@
         "type": "github"
       }
     },
-    "nixpkgs-master": {
-      "locked": {
-        "lastModified": 1796980299,
-        "narHash": "sha256-HVZD4cAbKAorH2z59lBW8YBForfJQmmgsKcviZbpkAA=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "47af990f8e0538fb1fd2bd0185d31c1048109ff3",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "master",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
     "nixpkgs-stable": {
       "locked": {
         "lastModified": 1796759870,
@@ -1053,7 +1037,6 @@
           "erthane",
           "nixpkgs"
         ],
-        "nixpkgs-master": "nixpkgs-master",
         "snavi": "snavi",
         "sub-nix": "sub-nix_2"
       }
