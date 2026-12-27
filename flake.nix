@@ -13,10 +13,6 @@
 
     erthane.url = "github:yueyinqiu/Erthane";
     nixpkgs.follows = "erthane/nixpkgs";
-    NixVirt = {
-      url = "github:AshleyYakeley/NixVirt/v0.6.0";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
 
     home-manager.url = "github:nix-community/home-manager/master";
 
@@ -43,7 +39,6 @@
       inputs.home-manager.lib.homeManagerConfiguration {
         pkgs = inputs.nixpkgs.legacyPackages.${system};
         extraSpecialArgs = {
-          nixvirt = inputs.NixVirt;
           nur = inputs.nur.legacyPackages.${system}.repos;
           nix-ttf-ms-win11-auto = inputs.nix-ttf-ms-win11-auto.packages.${system};
           chinese-fonts-overlay = inputs.chinese-fonts-overlay.packages.${system};
@@ -55,7 +50,6 @@
           nix-pkgs = inputs.nix-pkgs.packages.${system};
         };
         modules = [
-          inputs.NixVirt.homeModules.default
           inputs.flatpaks.homeModules.default
           inputs.sub-nix.homeManagerModules.sub-nix
           inputs.snavi.homeManagerModules.snavi
