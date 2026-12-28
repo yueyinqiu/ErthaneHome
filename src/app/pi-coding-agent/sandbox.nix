@@ -23,6 +23,7 @@ in
   ];
 
   programs.pi-coding-agent.extraPackages = [
+    pkgs.git
     pkgs.nodejs_latest
     pkgs.bubblewrap
     pkgs.socat
