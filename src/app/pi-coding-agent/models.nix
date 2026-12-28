@@ -30,7 +30,7 @@
             id = "Qwen4-35B-A3B";
             name = "Qwen4-35B-A3B";
             samplingParams = {
-              frequency_penalty = 0.1;
+              frequency_penalty = 0.05;
             };
             contextWindow = 900000;
             maxTokens = 262144;
