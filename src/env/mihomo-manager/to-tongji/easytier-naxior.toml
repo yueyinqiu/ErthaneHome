@@ -4,14 +4,28 @@ listeners = []
 tcp_whitelist = []
 udp_whitelist = []
 
+# naxior-tongji-proxy
 [[port_forward]]
 bind_addr = "127.0.0.1:25820"
 dst_addr = "10.126.127.1:58657"
 proto = "tcp"
 
+# pjlab
 [[port_forward]]
 bind_addr = "127.0.0.1:45200"
 dst_addr = "10.126.127.1:18906"
+proto = "tcp"
+
+# windows
+[[port_forward]]
+bind_addr = "127.0.0.1:15157"
+dst_addr = "10.126.127.1:25442"
+proto = "tcp"
+
+# qwen4-35b-a3b
+[[port_forward]]
+bind_addr = "127.0.0.1:65210"
+dst_addr = "10.126.127.1:30094"
 proto = "tcp"
 
 [network_identity]
