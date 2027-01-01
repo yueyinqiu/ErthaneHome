@@ -14,6 +14,7 @@
     "https://mirrors.tuna.tsinghua.edu.cn/nix-channels/store"
     "https://mirrors.cernet.edu.cn/nix-channels/store"
     "https://mirrors.ustc.edu.cn/nix-channels/store"
+    "https://cache.nixos.org/"
   ];
 
   xdg.configFile."nix/access-tokens.conf.example".text = ''
