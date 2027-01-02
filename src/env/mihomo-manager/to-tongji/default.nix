@@ -61,6 +61,10 @@
       EnvironmentFile = "${config.xdg.configHome}/home-manager-mihomo-manager/to-tongji/tj-tunnel.env";
       ExecStart = lib.hm.strings.escapeSystemdExecArgs [
         "${tj-tunnel.tj-tunnel}/bin/tj-tunnel"
+        "-listen"
+        "127.0.0.1:58343"
+        "-udp-listen"
+        "127.0.0.1:58343"
       ];
       Restart = "on-failure";
     };

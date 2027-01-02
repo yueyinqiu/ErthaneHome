@@ -33,5 +33,5 @@ proxies:
   - name: tj-tunnel
     type: socks5
     server: 127.0.0.1
-    port: 24679
+    port: 58343
     udp: true
