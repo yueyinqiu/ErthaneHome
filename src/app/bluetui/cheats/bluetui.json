@@ -1,0 +1,10 @@
+{
+  "Command": [
+    {
+      "$type": "CommandTokenLiteral",
+      "Value": "bluetui"
+    }
+  ],
+  "Description": "bluetui; bluetooth; device",
+  "ExtraArguments": false
+}
