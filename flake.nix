@@ -26,6 +26,7 @@
     sub-nix.url = "github:yueyinqiu/SubNix";
     snavi.url = "github:yueyinqiu/Snavi-Nix";
     home-manager-mihomo-manager.url = "github:MihomoManager/HomeManagerMihomoManager";
+    home-manager-easytier.url = "github:yueyinqiu/HomeManagerEasytier";
     baidunetdisk.url = "github:yueyinqiu/BaidunetdiskNix";
     nixpak.url = "github:nixpak/nixpak";
     nix-pkgs.url = "github:Veng0923/nix-pkgs";
@@ -56,6 +57,7 @@
           inputs.sub-nix.homeManagerModules.sub-nix
           inputs.snavi.homeManagerModules.snavi
           inputs.home-manager-mihomo-manager.homeManagerModules.home-manager-mihomo-manager
+          inputs.home-manager-easytier.homeManagerModules.home-manager-easytier
           (inputs.import-tree ./src)
         ];
       };
