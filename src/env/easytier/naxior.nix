@@ -42,26 +42,6 @@ let
       use_smoltcp = true;
       enable_quic_proxy = true;
     };
-
-    peer = [
-      # https://ruixuan.online/uptime/easytier
-      { uri = "udp://us01.225284.xyz:11010"; }
-      { uri = "tcp://easytier.weiai.org.cn:11010"; }
-      { uri = "txt://net.qicwken.top"; }
-      { uri = "udp://et.basd1.de:11010"; }
-      { uri = "wss://bja-etpbc.teleseon.cn"; }
-      { uri = "wss://et.w0m.top"; }
-      { uri = "tcp://225284.xyz:11010"; }
-      { uri = "wss://et.南梁.com"; }
-      { uri = "tcp://183.230.36.171:11010"; }
-      { uri = "tcp://et-cn-02.kivotos.online:11010"; }
-      { uri = "tcp://et.sumnight.top:11010"; }
-      { uri = "tcp://et1.fuis.top:11010"; }
-      { uri = "tcp://net.vpspersonxu.xyz:11010"; }
-      { uri = "wss://et.chinokou.cn"; }
-      # https://et-public.lctn.top/
-      { uri = "wss://et-pub.lctn.top"; }
-    ];
   };
 in
 {
@@ -78,5 +58,6 @@ in
 
   xdg.configFile."easytier/naxior/env.example".text = ''
     ET_NETWORK_SECRET="xxxxxx"
+    ET_PEERS="p1,p2,p3"
   '';
 }
