@@ -46,6 +46,8 @@ let
 
             "${config.home.homeDirectory}/.ssh"
             "${config.xdg.configHome}/git"
+            "${config.xdg.configHome}/nix"
+            
             (sloth.envOr "SSH_AUTH_SOCK" "/dev/null")
           ];
         };

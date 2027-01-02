@@ -45,6 +45,7 @@ let
             
             "${config.home.homeDirectory}/.ssh"
             "${config.xdg.configHome}/git"
+            "${config.xdg.configHome}/nix"
           ];
 
           env = {
