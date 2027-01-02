@@ -792,6 +792,22 @@
         "type": "github"
       }
     },
+    "nixpkgs_18": {
+      "locked": {
+        "lastModified": 1798465808,
+        "narHash": "sha256-5MIUMnEVzI7fB5zVYtp7fVQCyDzDlwexov826oEZs/E=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c4761e97a7a1219b83355ea42658cecc5f6d9b40",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs_2": {
       "locked": {
         "lastModified": 1795371335,
@@ -1032,7 +1048,8 @@
           "nixpkgs"
         ],
         "snavi": "snavi",
-        "sub-nix": "sub-nix_2"
+        "sub-nix": "sub-nix_2",
+        "tj-tunnel": "tj-tunnel"
       }
     },
     "snavi": {
@@ -1086,6 +1103,24 @@
       "original": {
         "owner": "yueyinqiu",
         "repo": "SubNix",
+        "type": "github"
+      }
+    },
+    "tj-tunnel": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_18"
+      },
+      "locked": {
+        "lastModified": 1798882696,
+        "narHash": "sha256-7hFKPGNAcoWAmkBhUUpmkc6gcWHpKEel98HFsLRWYIw=",
+        "owner": "yueyinqiu",
+        "repo": "TjTunnelNix",
+        "rev": "222565c2b06c4426399ed6870d354532b9d98fd9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "yueyinqiu",
+        "repo": "TjTunnelNix",
         "type": "github"
       }
     },
