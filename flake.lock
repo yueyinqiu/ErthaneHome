@@ -302,6 +302,21 @@
         "type": "github"
       }
     },
+    "home-manager-easytier": {
+      "locked": {
+        "lastModified": 1798890654,
+        "narHash": "sha256-mDZv3oIsfYXuqPkaW1BmvRWVnxM5mhMA4CY2dTNUsCk=",
+        "owner": "yueyinqiu",
+        "repo": "HomeManagerEasytier",
+        "rev": "5e87ad2c7eb70055ec40f65a593ea1f2ef1a49ac",
+        "type": "github"
+      },
+      "original": {
+        "owner": "yueyinqiu",
+        "repo": "HomeManagerEasytier",
+        "type": "github"
+      }
+    },
     "home-manager-mihomo-manager": {
       "inputs": {
         "mihomo-manager-mihomo-mixin": "mihomo-manager-mihomo-mixin",
@@ -1035,6 +1050,7 @@
         "erthane": "erthane",
         "flatpaks": "flatpaks",
         "home-manager": "home-manager",
+        "home-manager-easytier": "home-manager-easytier",
         "home-manager-mihomo-manager": "home-manager-mihomo-manager",
         "import-tree": "import-tree_2",
         "mindustry-bin": "mindustry-bin",
