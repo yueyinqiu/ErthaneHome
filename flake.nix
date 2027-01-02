@@ -49,7 +49,7 @@
           baidunetdisk = inputs.baidunetdisk.packages.${system};
           nixpak = inputs.nixpak;
           nix-pkgs = inputs.nix-pkgs.packages.${system};
-          tj-tunnel = inputs.tj-tunnel.packages.${system}.tj-tunnel;
+          tj-tunnel = inputs.tj-tunnel.packages.${system};
         };
         modules = [
           inputs.flatpaks.homeModules.default

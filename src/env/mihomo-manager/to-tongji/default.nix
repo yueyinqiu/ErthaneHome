@@ -2,6 +2,7 @@
   config,
   pkgs,
   lib,
+  tj-tunnel,
   ...
 }:
 {
@@ -47,6 +48,19 @@
         "${config.my.packages.easytier}/bin/easytier-core"
         "-c"
         ./easytier-naxior.toml
+      ];
+      Restart = "on-failure";
+    };
+  };
+
+  systemd.user.services.tj-tunnel = {
+    Unit = {
+      Description = "TJ Tunnel — Tongji campus VPN as a SOCKS5 gateway";
+    };
+    Service = {
+      EnvironmentFile = "${config.xdg.configHome}/home-manager-mihomo-manager/to-tongji/tj-tunnel.env";
+      ExecStart = lib.hm.strings.escapeSystemdExecArgs [
+        "${tj-tunnel.tj-tunnel}/bin/tj-tunnel"
       ];
       Restart = "on-failure";
     };
