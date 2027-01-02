@@ -29,6 +29,7 @@
     baidunetdisk.url = "github:yueyinqiu/BaidunetdiskNix";
     nixpak.url = "github:nixpak/nixpak";
     nix-pkgs.url = "github:Veng0923/nix-pkgs";
+    tj-tunnel.url = "github:yueyinqiu/TjTunnelNix";
   };
 
   outputs = inputs: {
@@ -48,6 +49,7 @@
           baidunetdisk = inputs.baidunetdisk.packages.${system};
           nixpak = inputs.nixpak;
           nix-pkgs = inputs.nix-pkgs.packages.${system};
+          tj-tunnel = inputs.tj-tunnel.packages.${system}.tj-tunnel;
         };
         modules = [
           inputs.flatpaks.homeModules.default
